@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MotoRider</title>
+<!-- AOS CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/3.0.0-beta.1/aos.css" />
+
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- Javascript -->
+   <script src="accesories.js"></script>
+   
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="accesories.css">
+</head>
+<body> 
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="../home/home.html">
+        <img src="../images/logo.png" alt="MotoRider Logo" height="40" class="d-inline-block align-text-top">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="../home/home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="../bikes/bikes.html">Bikes</a></li>
+          <li class="nav-item"><a class="nav-link active" href="../accessories/accessories.html">Accessories</a></li>
+          <li class="nav-item"><a class="nav-link" href="../about/about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="../contact/contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Filter Buttons -->
+<div class="filter-buttons text-center my-5">
+  <button class="filter-btn active" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="helmets">Helmets</button>
+  <button class="filter-btn" data-filter="accessories">Accessories</button>
+  <button class="filter-btn" data-filter="gear">Gear & Tech</button>
+</div>
+
+  <!-- Helmet Section -->
+  <section class="helmet-section"  data-aos="fade-up" data-aos-delay="150">
+    <h2 class="helmet-title text-center">Helmets</h2>
+    <div class="helmet-cards">
+
+      <!-- Shoei RF-1400 -->
+      <div class="helmet-card">
+        <div class="helmet-image-wrapper">
+          <img src="../images/shoei-rf1400.png" alt="Shoei RF-1400 Helmet">
+        </div>
+        <h3 class="helmet-model">Shoei RF-1400</h3>
+        <p class="helmet-description">Wind-tunnel refined for quiet, aerodynamic performance.</p>
+        <span class="helmet-price">$589.99</span>
+        <button class="helmet-button">View Details</button>
+      </div>
+
+      <!-- Arai Corsair-X -->
+      <div class="helmet-card">
+        <div class="helmet-image-wrapper">
+          <img src="../images/arai-corsairx.png" alt="Arai Corsair-X Helmet">
+        </div>
+        <h3 class="helmet-model">Arai Corsair-X</h3>
+        <p class="helmet-description">Race-grade protection with hand-built precision.</p>
+        <span class="helmet-price">$849.95</span>
+        <button class="helmet-button">View Details</button>
+      </div>
+
+      <!-- AGV K6 -->
+      <div class="helmet-card">
+        <div class="helmet-image-wrapper">
+          <img src="../images/agv-k6.png" alt="AGV K6 Helmet">
+        </div>
+        <h3 class="helmet-model">AGV K6</h3>
+        <p class="helmet-description">Featherweight shell with aggressive street styling.</p>
+        <span class="helmet-price">$499.95</span>
+        <button class="helmet-button">View Details</button>
+      </div>
+
+      <!-- Bell Race Star DLX -->
+      <div class="helmet-card">
+        <div class="helmet-image-wrapper">
+          <img src="../images/bell-racestar.png" alt="Bell Race Star DLX Helmet">
+        </div>
+        <h3 class="helmet-model">Bell Race Star DLX</h3>
+        <p class="helmet-description">Carbon shell and ProTint visor for elite riders.</p>
+        <span class="helmet-price">$799.95</span>
+        <button class="helmet-button">View Details</button>
+      </div>
+
+      <!-- HJC RPHA 11 Pro -->
+      <div class="helmet-card">
+        <div class="helmet-image-wrapper">
+          <img src="../images/hjc-rpha1.png" alt="HJC RPHA 11 Pro Helmet">
+        </div>
+        <h3 class="helmet-model">HJC RPHA 11 Pro</h3>
+        <p class="helmet-description">Track-tested aerodynamics with emergency cheek pad system.</p>
+        <span class="helmet-price">$399.99</span>
+        <button class="helmet-button">View Details</button>
+      </div>
+
+      <!-- Scorpion EXO-R1 Air -->
+      <div class="helmet-card">
+        <div class="helmet-image-wrapper">
+          <img src="../images/scorpion-exor1.png" alt="Scorpion EXO-R1 Air Helmet">
+        </div>
+        <h3 class="helmet-model">Scorpion EXO-R1 Air</h3>
+        <p class="helmet-description">Race-ready fit with inflatable cheek pads and bold graphics.</p>
+        <span class="helmet-price">$429.95</span>
+        <button class="helmet-button">View Details</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- accessory-sec -->
+<section class="accessory-section" >
+  <div class="accessory-cards">
+
+    <!-- Alpinestars GP Pro R3 Gloves -->
+    <div class="accessory-card">
+      <h2 class="accessory-title">Accessories</h2>
+      <div class="accessory-image-wrapper">
+        <img src="../images/alpinestars-gppror3.png" alt="Alpinestars GP Pro R3 Gloves">
+      </div>
+      <h3 class="accessory-model">Alpinestars GP Pro R3 Gloves</h3>
+      <p class="accessory-description">Track-ready leather gloves with advanced knuckle protection.</p>
+      <span class="accessory-price">$279.95</span>
+      <button class="accessory-button">View Details</button>
+    </div>
+
+    <!-- Dainese Super Speed Textile Jacket -->
+    <div class="accessory-card">
+      <h2 class="accessory-title">Accessories</h2>
+      <div class="accessory-image-wrapper">
+        <img src="../images/dainese-superspeed.png" alt="Dainese Super Speed Textile Jacket">
+      </div>
+      <h3 class="accessory-model">Dainese Super Speed Jacket</h3>
+      <p class="accessory-description">Aggressive styling with CE-rated armor and airflow panels.</p>
+      <span class="accessory-price">$349.99</span>
+      <button class="accessory-button">View Details</button>
+    </div>
+
+    <!-- REV'IT! Apex Air H2O Pants -->
+    <div class="accessory-card">
+      <h2 class="accessory-title">Accessories</h2>
+      <div class="accessory-image-wrapper">
+        <img src="../images/revit-apexair.png" alt="REV'IT! Apex Air H2O Pants">
+      </div>
+      <h3 class="accessory-model">REV'IT! Apex Air Pants</h3>
+      <p class="accessory-description">Waterproof sport pants with mesh ventilation zones.</p>
+      <span class="accessory-price">$229.99</span>
+      <button class="accessory-button">View Details</button>
+    </div>
+
+    <!-- TCX RT-Race Pro Air Boots -->
+    <div class="accessory-card">
+      <h2 class="accessory-title">Accessories</h2>
+      <div class="accessory-image-wrapper">
+        <img src="../images/tcx-rtrace.png" alt="TCX RT-Race Pro Air Boots">
+      </div>
+      <h3 class="accessory-model">TCX RT-Race Pro Boots</h3>
+      <p class="accessory-description">High-performance boots with reinforced heel and toe sliders.</p>
+      <span class="accessory-price">$399.95</span>
+      <button class="accessory-button">View Details</button>
+    </div>
+
+    <!-- Kriega R20 Backpack -->
+    <div class="accessory-card">
+      <h2 class="accessory-title">Accessories</h2>
+      <div class="accessory-image-wrapper">
+        <img src="../images/kriega-r20.png" alt="Kriega R20 Backpack">
+      </div>
+      <h3 class="accessory-model">Kriega R20 Backpack</h3>
+      <p class="accessory-description">Ergonomic riding backpack with Quadloc harness system.</p>
+      <span class="accessory-price">$189.00</span>
+      <button class="accessory-button">View Details</button>
+    </div>
+
+    <!-- Oxford Stormex Motorcycle Cover -->
+    <div class="accessory-card">
+      <h2 class="accessory-title">Accessories</h2>
+      <div class="accessory-image-wrapper">
+        <img src="../images/oxford-stormex.png" alt="Oxford Stormex Motorcycle Cover">
+      </div>
+      <h3 class="accessory-model">Oxford Stormex Cover</h3>
+      <p class="accessory-description">All-weather protection with heat-resistant panels and lock holes.</p>
+      <span class="accessory-price">$129.95</span>
+      <button class="accessory-button">View Details</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- gear -->
+<section class="gear-section" >
+  <div class="gear-cards">
+
+    <!-- Frame Sliders -->
+    <div class="gear-card">
+      <h2 class="gear-title">Gear & Tech</h2>
+      <div class="gear-image-wrapper">
+        <img src="../images/frame-sliders.png" alt="Frame Sliders">
+      </div>
+      <h3 class="gear-model">R&G Frame Sliders</h3>
+      <p class="gear-description">Impact-absorbing sliders to protect your bike in a slide or drop.</p>
+      <span class="gear-price">$89.99</span>
+      <button class="gear-button">View Details</button>
+    </div>
+
+    <!-- Bluetooth Communicator -->
+    <div class="gear-card">
+      <h2 class="gear-title">Gear & Tech</h2>
+      <div class="gear-image-wrapper">
+        <img src="../images/bluetooth-communicator.png" alt="Bluetooth Communicator">
+      </div>
+      <h3 class="gear-model">Cardo Packtalk Edge</h3>
+      <p class="gear-description">Mesh intercom system with voice control and crystal-clear audio.</p>
+      <span class="gear-price">$389.00</span>
+      <button class="gear-button">View Details</button>
+    </div>
+
+    <!-- Helmet Camera -->
+    <div class="gear-card">
+      <h2 class="gear-title">Gear & Tech</h2>
+      <div class="gear-image-wrapper">
+        <img src="../images/helmet-camera.png" alt="Helmet Camera">
+      </div>
+      <h3 class="gear-model">GoPro Hero12 Black</h3>
+      <p class="gear-description">4K video with stabilization and waterproof housing for epic rides.</p>
+      <span class="gear-price">$399.99</span>
+      <button class="gear-button">View Details</button>
+    </div>
+
+    <!-- Phone Mount -->
+    <div class="gear-card">
+      <h2 class="gear-title">Gear & Tech</h2>
+      <div class="gear-image-wrapper">
+        <img src="../images/phone-mount.png" alt="Phone Mount">
+      </div>
+      <h3 class="gear-model">RAM X-Grip Mount</h3>
+      <p class="gear-description">Secure, vibration-resistant phone mount with universal compatibility.</p>
+      <span class="gear-price">$59.95</span>
+      <button class="gear-button">View Details</button>
+    </div>
+
+    <!-- Cleaning Kit -->
+    <div class="gear-card">
+      <h2 class="gear-title">Gear & Tech</h2>
+      <div class="gear-image-wrapper">
+        <img src="../images/cleaning-kit.png" alt="Cleaning Kit">
+      </div>
+      <h3 class="gear-model">Muc-Off Ultimate Kit</h3>
+      <p class="gear-description">Complete cleaning system with bike wash, brushes, and microfiber cloths.</p>
+      <span class="gear-price">$99.99</span>
+      <button class="gear-button">View Details</button>
+    </div>
+
+    <!-- Usb Charger -->
+    <div class="gear-card">
+      <h2 class="gear-title">Gear & Tech</h2>
+      <div class="gear-image-wrapper">
+        <img src="../images/usb-charger.png" alt="USB Handlebar Charger">
+      </div>
+      <h3 class="gear-model">Battery Tender USB Charger</h3>
+      <p class="gear-description">Weatherproof USB charger with quick-connect for on-the-go device power.</p>
+      <span class="gear-price">$34.95</span>
+      <button class="gear-button">View Details</button>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light pt-5 pb-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <h5 class="text-uppercase fw-bold">IronSteed Motors</h5>
+          <p>Driven by passion, powered by performance. IronSteed Motors delivers premium motorcycles, gear, and accessories for riders who live for the road.</p>
+          <p><i class="bi bi-geo-alt-fill me-2"></i>123 Steelhorse Blvd, Prizren, Kosovo</p>
+          <p><i class="bi bi-envelope-fill me-2"></i>support@ironsteedmotors.com</p>
+          <p><i class="bi bi-telephone-fill me-2"></i>+383 49 123 456</p>
+        </div>
+        <div class="col-md-2 mb-4">
+          <h6 class="text-uppercase fw-bold">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Bikes</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Accessories</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h6 class="text-uppercase fw-bold">Customer Service</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-light text-decoration-none">FAQs</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Shipping & Returns</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Warranty</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Track Order</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h6 class="text-uppercase fw-bold">Stay Connected</h6>
+          <form class="mb-3">
+            <div class="input-group">
+              <input type="email" class="form-control" placeholder="Your email">
+              <button class="btn btn-outline-light" type="submit">Subscribe</button>
+            </div>
+          </form>
+          <div>
+            <a href="https://www.facebook.com" class="text-light me-3"><i class="bi bi-facebook fs-4"></i></a>
+            <a href="https://www.instagram.com" class="text-light me-3"><i class="bi bi-instagram fs-4"></i></a>
+            <a href="x.com" class="text-light me-3"><i class="bi bi-twitter fs-4"></i></a>
+            <a href="https://www.youtube.com/" class="text-light"><i class="bi bi-youtube fs-4"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="row mt-4">
+        <div class="col text-center">
+          <p class="mb-0">&copy; 2025 IronSteed Motors. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="navbar-footer.js"></script>
+  <!-- aos javascirpt-->
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/3.0.0-beta.1/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/3.0.0-beta.1/aos.js"></script>
+  <script>
+    AOS.init({
+      easing: 'ease-in-out',
+      once: true // only animate once, not every scroll
+    });
+  </script>
+</body>
+</html>

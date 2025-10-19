@@ -1,0 +1,375 @@
+:root {
+  --navbar-height: 56px;
+}
+
+body {
+  background-color: #000;
+}
+
+/* Footer tweaks */
+footer a:hover {
+  text-decoration: underline;
+}
+
+footer .input-group input {
+  border-radius: 0;
+}
+
+footer .input-group .btn {
+  border-radius: 0;
+}
+
+/* -------------------- HELMETS -------------------- */
+.helmet-section {
+  background-color: #000;
+  padding: 60px 20px;
+}
+
+.helmet-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+@media (max-width: 900px) {
+  .helmet-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .helmet-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.helmet-card {
+  background-color: #000;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.helmet-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: white;
+}
+
+.helmet-image-wrapper {
+  width: 100%;
+  max-width: 320px;
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.helmet-image-wrapper img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.helmet-model {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.helmet-description {
+  font-size: 1rem;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.helmet-price {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #ff3333;
+  margin-bottom: 20px;
+}
+
+.helmet-button {
+  background-color: #cc0000;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.helmet-button:hover {
+  background-color: #aa0000;
+}
+
+/* -------------------- ACCESSORIES -------------------- */
+.accessory-section {
+  background-color: #000;
+  padding: 60px 20px;
+}
+
+.accessory-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+@media (max-width: 900px) {
+  .accessory-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .accessory-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.accessory-card {
+  background-color: #000;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.accessory-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.accessory-image-wrapper {
+  width: 100%;
+  max-width: 320px;
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.accessory-image-wrapper img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.accessory-model {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.accessory-description {
+  font-size: 1rem;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.accessory-price {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #ff3333;
+  margin-bottom: 20px;
+}
+
+.accessory-button {
+  background-color: #cc0000;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.accessory-button:hover {
+  background-color: #aa0000;
+}
+
+/* -------------------- GEAR -------------------- */
+.gear-section {
+  background-color: #000;
+  padding: 60px 20px;
+}
+
+.gear-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+@media (max-width: 900px) {
+  .gear-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .gear-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.gear-card {
+  background-color: #000;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gear-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.gear-image-wrapper {
+  width: 100%;
+  max-width: 320px;
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.gear-image-wrapper img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.gear-model {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.gear-description {
+  font-size: 1rem;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.gear-price {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #ff3333;
+  margin-bottom: 20px;
+}
+
+.gear-button {
+  background-color: #cc0000;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.gear-button:hover {
+  background-color: #aa0000;
+}
+
+/* Filter Buttons */
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.filter-btn {
+  background-color: #cc0000;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.filter-btn:hover {
+  background-color: #aa0000;
+  transform: translateY(-2px);
+}
+
+.filter-btn.active {
+  background-color: #ff3333;
+}
+/* Filter Buttons Container */
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  padding: 0 1rem;
+}
+
+/* Individual Button Styling */
+.filter-btn {
+  background-color: #cc0000;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  flex: 1 1 auto;
+  max-width: 200px;
+  text-align: center;
+}
+
+/* Hover and Active States */
+.filter-btn:hover {
+  background-color: #aa0000;
+  transform: translateY(-2px);
+}
+
+.filter-btn.active {
+  background-color: #ff3333;
+}
+
+/* Responsive Typography */
+@media (max-width: 768px) {
+  .filter-btn {
+    font-size: 0.9rem;
+    padding: 10px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .filter-btn {
+    font-size: 0.85rem;
+    padding: 8px 16px;
+  }
+}

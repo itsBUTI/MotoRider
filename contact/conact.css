@@ -1,0 +1,209 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; line-height: 1.6; color: #222; background: #f9f9f9; }
+
+
+
+/* Hero */
+.contact-hero {
+  background: url('../images/contact-hero.jpg') center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px;
+  position: relative;
+}
+.contact-hero .overlay {
+  background: rgba(0,0,0,0.5);
+  padding: 60px 20px;
+}
+.contact-hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+.contact-hero p { font-size: 1.2rem; }
+.contact-hero {
+  position: relative;
+  background: url('../images/contact-hero.jpg') center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 120px 20px;
+  height: 560px;
+}
+
+.contact-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    rgba(0,0,0,0.55),
+    rgba(0,0,0,0.35)
+  );
+}
+.contact-hero .overlay {
+  position: relative;
+  z-index: 1;
+}
+.contact-hero {
+  background-attachment: fixed;
+}
+
+/* Contact info */
+.contact-info {
+  margin: 60px auto;
+  max-width: 1100px;
+}
+
+.contact-info .section-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.contact-info .section-intro {
+  text-align: center;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.contact-info .card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 1 10px 18px rgba(0,0,0,0.08);
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-info .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+}
+
+.contact-info .card-title {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.contact-info .contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 15px;
+}
+
+.contact-info .contact-list li {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.contact-info .contact-list a {
+  color: #111;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-info .contact-list a:hover {
+  text-decoration: underline;
+}
+.contact-info {
+  max-width: 1100px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.contact-info .section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.contact-info .section-intro {
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.contact-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+
+.contact-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.contact-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+}
+
+.contact-card ul li {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.contact-card a {
+  color: #111;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-card a:hover {
+  text-decoration: underline;
+}
+
+.contact-card .note {
+  font-size: 0.85rem;
+  color: #777;
+  margin-top: 8px;
+}
+
+/* Form */
+.contact-form { max-width: 700px; margin: 60px auto; }
+.contact-form h2 { margin-bottom: 20px; }
+.contact-form form { display: flex; flex-direction: column; gap: 15px; }
+.contact-form input, .contact-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+.contact-form .btn {
+  background: #111;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  outline: 1px solid black;
+}
+.contact-form .btn:hover { background: #fff;color:#111; }
+
+/* Map */
+.contact-map { width: 1100px; margin: 60px auto; }
+.contact-map h2 { margin-bottom: 20px; }
+
+/* Footer */
+.footer { background: #111; color: #fff; text-align: center; padding: 20px; margin-top: 60px; }

@@ -1,0 +1,248 @@
+/* === Footer Overrides === */
+footer, 
+footer p, 
+footer h5, 
+footer h6, 
+footer a, 
+footer li, 
+footer small,
+#leadmb-4,
+.cta-title{
+  color: #fff !important;   /* force white text */
+}
+
+footer a:hover {
+  color: #ccc !important;   /* lighter gray on hover */
+}
+.about-hero h1, p{ 
+color: white;
+}
+/* === Global Reset for Text === */
+body, p, h1, h2, h3, h4, h5, h6, li, figcaption, small {
+  color: #000 !important; /* force black text everywhere */
+}
+
+/* === Section Titles === */
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 32px;
+  color: #000; /* black instead of red */
+}
+/* Hero Section */
+.about-hero {
+  height: 100vh; /* full viewport height */
+  background-image: url('../images/hero-section-about.png'); /* replace with your chosen image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.about-overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.45); /* dark overlay for readability */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.about-content h1,
+.about-content p{
+  color: #fff !important; /* force all hero text to white */
+}
+
+.about-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.about-content p {
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+}
+
+.about-content .btn {
+  font-size: 1.1rem;
+  padding: 0.75rem 2rem;
+}
+
+
+/* === History Section === */
+.about-history p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.about-history img {
+  border-radius: 12px;
+}
+
+/* Mission, Values & Vision Section with Background */
+.about-values-section {
+  position: relative;
+  background-image: url('../images/missions-bg.png'); /* replace with your chosen image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff; /* default text white */
+}
+
+.about-values-overlay {
+  background: rgba(0, 0, 0, 0.55); /* dark overlay for readability */
+  width: 100%;
+  height: 100%;
+}
+
+.about-values-section .section-title {
+  color: #fff; /* ensure title is white */
+}
+
+.about-values-section .card {
+  background: rgba(255, 255, 255, 0.9); /* semi-transparent white cards */
+  border-radius: 10px;
+}
+
+.about-values-section .card h3 {
+  color: #000; /* black text inside cards */
+}
+
+.about-values-section .card p,
+.about-values-section .card ul,
+.about-values-section .card li {
+  color: #333;
+}
+
+/* === Timeline Section === */
+.timeline {
+  border-left: 3px solid #000;
+  padding-left: 20px;
+}
+.timeline-item {
+  position: relative;
+  margin-bottom: 18px;
+  font-size: 1rem;
+}
+.timeline-item .year {
+  font-weight: 700;
+  margin-right: 6px;
+}
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -11px;
+  top: 3px;
+  width: 14px;
+  height: 14px;
+  background: #000;
+  border-radius: 50%;
+}
+
+/* === Gallery Section === */
+.about-gallery img {
+  transition: transform 0.3s ease;
+  border-radius: 8px;
+}
+.about-gallery img:hover {
+  transform: scale(1.03);
+}
+.gallery-figure {
+  margin: 0;
+}
+.gallery-figure figcaption {
+  font-size: 0.9rem;
+  margin-top: 8px;
+  text-align: center;
+}
+
+/* === Community Section === */
+.about-community .section-intro {
+  max-width: 820px;
+  margin: 0 auto 24px;
+}
+.community-img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border: 3px solid #000; /* black frame */
+}
+.about-community h4 {
+  font-weight: 600;
+  margin-top: 10px;
+}
+.about-community p {
+  font-size: 0.95rem;
+}
+
+
+/* CTA Section */
+.about-cta {
+  position: relative;
+  background-image: url('../images/cta-bg.jpg'); /* replace with a strong motorcycle/cultural image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+}
+
+.cta-overlay {
+  background: rgba(0,0,0,0.65); /* dark overlay for readability */
+  width: 100%;
+  height: 100%;
+  padding: 60px 0;
+}
+
+.cta-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.about-cta p {
+  color: #f1f1f1;
+}
+
+.about-cta .btn {
+  margin-top: 10px;
+}
+
+.about-cta .card {
+  background: rgba(255,255,255,0.9);
+  border-radius: 10px;
+}
+
+.about-cta .card h4 {
+  color: #000;
+}
+
+.about-cta .card p {
+  color: #333;
+}
+/* Default button styles */
+.about-cta .btn {
+  transition: all 0.3s ease;
+}
+
+/* Active state */
+.about-cta .btn.active {
+  background-color: #fff !important;
+  color: #000 !important;
+  border-color: #fff !important;
+}
+
+
+/* === Fade-in Animation === */
+.fade-init {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}

@@ -1,0 +1,1620 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>MotoRider</title>
+      <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="bikes.css" />
+  </head>
+  <body>
+      <!-- Sticky Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="../home/home.html">
+          <img
+            src="../images/logo.png"
+            alt="MotoRider Logo"
+            height="40"
+            class="d-inline-block align-text-top"
+          >
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="../home/home.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link active" href="../bikes/bikes.html">Bikes</a></li>
+            <li class="nav-item"><a class="nav-link" href="../accessories/accessories.html">Accessories</a></li>
+            <li class="nav-item"><a class="nav-link" href="../about/about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="../contact/contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- yamaha -->
+  <section class="yamaha-section" id="yamaha-section">
+  <div class="overlay">
+    <h2 class="yamaha-header">Yamaha</h2>
+    <div class="bike-cards">
+
+      <!-- Yamaha R1 -->
+      <div class="bike-card">
+        <img src="../images/YamahaR1-bikes.png" alt="Yamaha R1">
+        <h3>Yamaha R1</h3>
+        <p>Superbike performance with MotoGP DNA.</p>
+        <span class="price">$17,999</span>
+        <button onclick="showYamahaR1Modal()">View Details</button>
+      </div>
+      
+      <!-- Yamaha MT-07 -->
+      <div class="bike-card">
+        <img src="../images/YamahaMT07-bikes.png" alt="Yamaha MT-07">
+        <h3>Yamaha MT‑07</h3>
+        <p>Lightweight, agile, and perfect for city rides.</p>
+        <span class="price">$7,999</span>
+        <button onclick="showYamahaMT07Modal()">View Details</button>
+      </div>
+
+      <!-- Yamaha Tenere 700 -->
+      <div class="bike-card">
+        <img src="../images/YamahaTenere700-bikes.png" alt="Yamaha Tenere 700">
+        <h3>Yamaha Tenere 700</h3>
+        <p>Adventure-ready with off-road capability.</p>
+        <span class="price">$10,499</span>
+        <button onclick="showYamahaTenere700Modal()">View Details</button>
+      </div>
+
+      <!-- Yamaha R3 -->
+      <div class="bike-card">
+        <img src="../images/YamahaR3-bikes.png" alt="Yamaha R3">
+        <h3>Yamaha R3</h3>
+        <p>Lightweight sportbike for new and seasoned riders.</p>
+        <span class="price">$5,499</span>
+        <button onclick="showYamahaR3Modal()">View Details</button>
+      </div>
+
+      <!-- Yamaha XSR700 -->
+      <div class="bike-card">
+        <img src="../images/YamahaXSR700-bikes.png" alt="Yamaha XSR700">
+        <h3>Yamaha XSR700</h3>
+        <p>Retro style meets modern performance.</p>
+        <span class="price">$8,799</span>
+        <button onclick="showYamahaXSR700Modal()">View Details</button>
+      </div>
+
+      <!-- Yamaha R7 -->
+      <div class="bike-card">
+        <img src="../images/YamahaR7-bikes.png" alt="Yamaha R7">
+        <h3>Yamaha R7</h3>
+        <p>Middleweight supersport with sharp handling.</p>
+        <span class="price">$9,199</span>
+        <button onclick="showYamahaR7Modal()">View Details</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+ <!-- kawasaki -->
+<section class="kawasaki-section" id="kawasaki-section">
+  <div class="kawasaki-overlay">
+    <h2 class="kawasaki-header">Kawasaki</h2>
+    <div class="kawasaki-cards">
+
+      <!-- Kawasaki Ninja ZX-10R -->
+      <div class="kawasaki-card">
+        <img src="../images/kawasaki-zx10r-bikes.png" alt="Kawasaki Ninja ZX-10R">
+        <h3>Ninja ZX‑10R</h3>
+        <p>Track-ready superbike with championship DNA.</p>
+        <span class="kawasaki-price">$17,499</span>
+        <button class="kawasaki-button" onclick="showKawasakiZx10rModal()">View Details</button>
+      </div>
+
+      <!-- Kawasaki Z650 -->
+      <div class="kawasaki-card">
+        <img src="../images/KawasakiZ650-bikes.png" alt="Kawasaki Z650">
+        <h3>Kawasaki Z650</h3>
+        <p>Agile naked bike with sporty performance.</p>
+        <span class="kawasaki-price">$8,299</span>
+        <button class="kawasaki-button" onclick="showKawasakiZ650Modal()">View Details</button>
+      </div>
+
+      <!-- Kawasaki Versys 650 -->
+      <div class="kawasaki-card">
+        <img src="../images/KawasakiVersys650-bikes.png" alt="Kawasaki Versys 650">
+        <h3>Versys 650</h3>
+        <p>Versatile touring machine for all roads.</p>
+        <span class="kawasaki-price">$9,199</span>
+        <button class="kawasaki-button" onclick="showKawasakiVersys650Modal()">View Details</button>
+      </div>
+
+      <!-- Kawasaki Ninja 400 -->
+      <div class="kawasaki-card">
+        <img src="../images/KawasakiNinja400-bikes.png" alt="Kawasaki Ninja 400">
+        <h3>Ninja 400</h3>
+        <p>Lightweight sportbike with aggressive styling.</p>
+        <span class="kawasaki-price">$5,699</span>
+        <button class="kawasaki-button" onclick="showKawasakiNinja400Modal()">View Details</button>
+      </div>
+
+      <!-- Kawasaki Z900RS -->
+      <div class="kawasaki-card">
+        <img src="../images/KawasakiZ900RS-bikes.png" alt="Kawasaki Z900RS">
+        <h3>Z900RS</h3>
+        <p>Retro styling meets modern muscle.</p>
+        <span class="kawasaki-price">$11,999</span>
+        <button class="kawasaki-button" onclick="showKawasakiZ900rsModal()">View Details</button>
+      </div>
+
+      <!-- Kawasaki KLX300 -->
+      <div class="kawasaki-card">
+        <img src="../images/KawasakiKLX300-bikes.png" alt="Kawasaki KLX300">
+        <h3>KLX300</h3>
+        <p>Dual-sport fun for street and trail.</p>
+        <span class="kawasaki-price">$6,199</span>
+        <button class="kawasaki-button" onclick="showKawasakiKlx300Modal()">View Details</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Honda   -->
+<section class="honda-section" id="honda-section">
+  <div class="honda-overlay">
+    <h2 class="honda-header">Honda</h2>
+    <div class="honda-cards">
+
+      <!-- Honda CBR1000RR-R Fireblade SP -->
+      <div class="honda-card">
+        <img src="../images/honda-cbr1000rr-fireblade-bikes.png" alt="Honda CBR1000RR-R Fireblade SP">
+        <h3>CBR1000RR-R Fireblade SP</h3>
+        <p>Precision superbike engineered for the track.</p>
+        <span class="honda-price">$28,900</span>
+        <button class="honda-button" onclick="showHondaCbr1000Modal()">View Details</button>
+      </div>
+
+      <!-- Honda CB650R -->
+      <div class="honda-card">
+        <img src="../images/honda-cb650r-bikes.png" alt="Honda CB650R">
+        <h3>CB650R</h3>
+        <p>Neo-sports café styling with inline-four power.</p>
+        <span class="honda-price">$9,399</span>
+        <button class="honda-button" onclick="showHondaCb650rModal()">View Details</button>
+      </div>
+
+      <!-- Honda Africa Twin -->
+      <div class="honda-card">
+        <img src="../images/honda-africa-twin-bikes.png" alt="Honda Africa Twin">
+        <h3>Africa Twin</h3>
+        <p>Adventure-ready with off-road DNA and touring comfort.</p>
+        <span class="honda-price">$14,499</span>
+        <button class="honda-button" onclick="showHondaAfricaTwinModal()">View Details</button>
+      </div>
+
+      <!-- Honda CBR500R -->
+      <div class="honda-card">
+        <img src="../images/honda-cbr500r-bikes.png" alt="Honda CBR500R">
+        <h3>CBR500R</h3>
+        <p>Sporty twin-cylinder performance for everyday riders.</p>
+        <span class="honda-price">$7,299</span>
+        <button class="honda-button" onclick="showHondaRebel500Modal()">View Details</button>
+      </div>
+
+      <!-- Honda Rebel 1100 -->
+      <div class="honda-card">
+        <img src="../images/honda-rebel1100-bikes.png" alt="Honda Rebel 1100">
+        <h3>Rebel 1100</h3>
+        <p>Modern cruiser with torque-rich twin and DCT option.</p>
+        <span class="honda-price">$9,549</span>
+        <button class="honda-button" onclick="showHondaGoldWingModal()">View Details</button>
+      </div>
+
+      <!-- Honda CRF300L -->
+      <div class="honda-card">
+        <img src="../images/honda-crf300l-bikes.png" alt="Honda CRF300L">
+        <h3>CRF300L</h3>
+        <p>Lightweight dual-sport for trail and urban terrain.</p>
+        <span class="honda-price">$5,699</span>
+        <button class="honda-button" onclick="showHondaCrf300lModal()">View Details</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- All models -->
+<!-- Yamaha R1 Modal -->
+<div id="yamahaR1Modal" class="bike-modal yamaha-bg">
+  <div class="bike-modal-content">
+    <!-- Close -->
+    <button class="bike-modal-close" onclick="hideYamahaR1Modal()" aria-label="Close details">×</button>
+
+    <!-- Header block -->
+    <div class="bike-modal-header">
+      <div class="bike-modal-title">
+        <h2>Yamaha R1</h2>
+        <p class="subtitle">MotoGP-inspired superbike for ultimate precision and performance</p>
+      </div>
+      <div class="bike-modal-meta">
+        <span class="badge in-stock">In stock</span>
+        <span class="badge warranty">2-year warranty</span>
+      </div>
+    </div>
+
+    <!-- Image -->
+    <img src="../images/YamahaR1-bikes.png" alt="Yamaha R1" class="bike-modal-img">
+
+    <!-- Key info -->
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Key specifications</h3>
+        <ul>
+          <li>Engine: 998cc Inline‑4 Crossplane</li>
+          <li>Power: ~200 hp</li>
+          <li>Torque: 112 Nm</li>
+          <li>Top speed: 299 km/h</li>
+          <li>Weight: 200 kg (wet)</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Technology & features</h3>
+        <ul>
+          <li>6‑axis IMU: traction, slide, lift, launch control</li>
+          <li>Up/down quickshifter with auto‑blip</li>
+          <li>KYB fully adjustable suspension</li>
+          <li>Riding modes + TFT display</li>
+          <li>Full LED lighting</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Shop details -->
+    <div class="shop-grid">
+      <div class="shop-card">
+        <h3>Pricing</h3>
+        <p class="price-strong">$17,999</p>
+        <p class="price-note">Financing from $299/month</p>
+      </div>
+      <div class="shop-card">
+        <h3>What’s included</h3>
+        <ul>
+          <li>Free first service (1,000 km)</li>
+          <li>Helmet discount for first-time buyers</li>
+          <li>Roadside assistance (12 months)</li>
+        </ul>
+      </div>
+      <div class="shop-card">
+        <h3>Availability</h3>
+        <ul>
+          <li>Immediate delivery</li>
+          <li>Test ride scheduling available</li>
+          <li>Trade‑in assessment on site</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta-row">
+      <a href="../contact/contact.html" class="cta-primary">Contact us to buy</a>
+      <button class="cta-secondary" onclick="hideYamahaR1Modal()">Close</button>
+    </div>
+  </div>
+</div>
+<!-- Mt-07 -->
+<div id="yamahaMT07Modal" class="bike-modal yamaha-bg">
+  <div class="bike-modal-content">
+    <button class="bike-modal-close" onclick="hideYamahaMT07Modal()" aria-label="Close details">×</button>
+
+    <div class="bike-modal-header">
+      <div class="bike-modal-title">
+        <h2>Yamaha MT‑07</h2>
+        <p class="subtitle">Agile naked bike with torque‑rich twin and everyday usability</p>
+      </div>
+      <div class="bike-modal-meta">
+        <span class="badge in-stock">In stock</span>
+        <span class="badge warranty">2‑year warranty</span>
+      </div>
+    </div>
+
+    <img src="../images/YamahaMT07-bikes.png" alt="Yamaha MT‑07" class="bike-modal-img">
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Key specifications</h3>
+        <ul>
+          <li>Engine: 689cc parallel twin</li>
+          <li>Power: 74 hp</li>
+          <li>Torque: 68 Nm</li>
+          <li>Top speed: 214 km/h</li>
+          <li>Weight: 184 kg</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Technology & features</h3>
+        <ul>
+          <li>Lightweight chassis for urban agility</li>
+          <li>Assist & slipper clutch</li>
+          <li>ABS braking system</li>
+          <li>LED headlight & indicators</li>
+          <li>Digital LCD display</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shop-grid">
+      <div class="shop-card">
+        <h3>Pricing</h3>
+        <p class="price-strong">$7,999</p>
+        <p class="price-note">Financing from $129/month</p>
+      </div>
+      <div class="shop-card">
+        <h3>What’s included</h3>
+        <ul>
+          <li>Free first service</li>
+          <li>1‑year roadside assistance</li>
+          <li>Helmet voucher</li>
+        </ul>
+      </div>
+      <div class="shop-card">
+        <h3>Availability</h3>
+        <ul>
+          <li>Immediate delivery</li>
+          <li>Test rides available</li>
+          <li>Trade‑in options</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="../contact/contact.html" class="cta-primary">Contact us to buy</a>
+      <button class="cta-secondary" onclick="hideYamahaMT07Modal()">Close</button>
+    </div>
+  </div>
+</div>
+<!-- tenere700 -->
+<div id="yamahaTenere700Modal" class="bike-modal yamaha-bg">
+  <div class="bike-modal-content">
+    <button class="bike-modal-close" onclick="hideYamahaTenere700Modal()" aria-label="Close details">×</button>
+
+    <div class="bike-modal-header">
+      <div class="bike-modal-title">
+        <h2>Yamaha Tenere 700</h2>
+        <p class="subtitle">Adventure‑ready dual‑sport with Dakar heritage</p>
+      </div>
+      <div class="bike-modal-meta">
+        <span class="badge in-stock">Pre‑order</span>
+        <span class="badge warranty">2‑year warranty</span>
+      </div>
+    </div>
+
+    <img src="../images/YamahaTenere700-bikes.png" alt="Yamaha Tenere 700" class="bike-modal-img">
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Key specifications</h3>
+        <ul>
+          <li>Engine: 689cc parallel twin</li>
+          <li>Power: 72 hp</li>
+          <li>Suspension: Long‑travel KYB</li>
+          <li>Weight: 204 kg</li>
+          <li>Fuel range: 350+ km</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Technology & features</h3>
+        <ul>
+          <li>Switchable ABS for off‑road</li>
+          <li>Rally‑style cockpit</li>
+          <li>Adjustable suspension</li>
+          <li>LED lighting</li>
+          <li>Adventure ergonomics</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shop-grid">
+      <div class="shop-card">
+        <h3>Pricing</h3>
+        <p class="price-strong">$10,499</p>
+        <p class="price-note">Financing from $169/month</p>
+      </div>
+      <div class="shop-card">
+        <h3>What’s included</h3>
+        <ul>
+          <li>Free pannier set</li>
+          <li>First service included</li>
+          <li>Adventure rider kit discount</li>
+        </ul>
+      </div>
+      <div class="shop-card">
+        <h3>Availability</h3>
+        <ul>
+          <li>Pre‑order now</li>
+          <li>Delivery in 4–6 weeks</li>
+          <li>Demo rides available</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="../contact/contact.html" class="cta-primary">Reserve now</a>
+      <button class="cta-secondary" onclick="hideYamahaTenere700Modal()">Close</button>
+    </div>
+  </div>
+</div>
+<!-- r3 -->
+<div id="yamahaR3Modal" class="bike-modal yamaha-bg">
+  <div class="bike-modal-content">
+    <button class="bike-modal-close" onclick="hideYamahaR3Modal()" aria-label="Close details">×</button>
+
+    <div class="bike-modal-header">
+      <div class="bike-modal-title">
+        <h2>Yamaha R3</h2>
+        <p class="subtitle">Lightweight supersport designed for new and seasoned riders alike</p>
+      </div>
+      <div class="bike-modal-meta">
+        <span class="badge in-stock">In stock</span>
+        <span class="badge warranty">2‑year warranty</span>
+      </div>
+    </div>
+
+    <img src="../images/YamahaR3-bikes.png" alt="Yamaha R3" class="bike-modal-img">
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Key specifications</h3>
+        <ul>
+          <li>Engine: 321cc parallel twin</li>
+          <li>Power: 42 hp</li>
+          <li>Top speed: 170 km/h</li>
+          <li>Weight: 169 kg</li>
+          <li>ABS: Standard</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Technology & features</h3>
+        <ul>
+          <li>Sport‑tuned suspension</li>
+          <li>Lightweight steel frame</li>
+          <li>LED headlights</li>
+          <li>Digital LCD display</li>
+          <li>Beginner‑friendly ergonomics</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shop-grid">
+      <div class="shop-card">
+        <h3>Pricing</h3>
+        <p class="price-strong">$5,499</p>
+        <p class="price-note">Financing from $89/month</p>
+      </div>
+      <div class="shop-card">
+        <h3>What’s included</h3>
+        <ul>
+          <li>Free first service</li>
+          <li>1‑year roadside assistance</li>
+          <li>Starter gear discount</li>
+        </ul>
+      </div>
+      <div class="shop-card">
+        <h3>Availability</h3>
+        <ul>
+          <li>Immediate delivery</li>
+          <li>Test rides available</li>
+          <li>Trade‑in options</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="../contact/contact.html" class="cta-primary">Contact us to buy</a>
+      <button class="cta-secondary" onclick="hideYamahaR3Modal()">Close</button>
+    </div>
+  </div>
+</div>
+<!-- xsr700 -->
+<div id="yamahaXSR700Modal" class="bike-modal yamaha-bg">
+  <div class="bike-modal-content">
+    <button class="bike-modal-close" onclick="hideYamahaXSR700Modal()" aria-label="Close details">×</button>
+
+    <div class="bike-modal-header">
+      <div class="bike-modal-title">
+        <h2>Yamaha XSR700</h2>
+        <p class="subtitle">Retro‑inspired styling with modern performance and reliability</p>
+      </div>
+      <div class="bike-modal-meta">
+        <span class="badge in-stock">Limited stock</span>
+        <span class="badge warranty">2‑year warranty</span>
+      </div>
+    </div>
+
+    <img src="../images/YamahaXSR700-bikes.png" alt="Yamaha XSR700" class="bike-modal-img">
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Key specifications</h3>
+        <ul>
+          <li>Engine: 689cc parallel twin</li>
+          <li>Power: 74 hp</li>
+          <li>Weight: 186 kg</li>
+          <li>ABS: Standard</li>
+          <li>Fuel capacity: 14L</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Technology & features</h3>
+        <ul>
+          <li>Retro‑modern design</li>
+          <li>Assist & slipper clutch</li>
+          <li>LED lighting</li>
+          <li>Comfortable upright ergonomics</li>
+          <li>Customizable accessories</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shop-grid">
+      <div class="shop-card">
+        <h3>Pricing</h3>
+        <p class="price-strong">$8,799</p>
+        <p class="price-note">Financing from $139/month</p>
+      </div>
+      <div class="shop-card">
+        <h3>What’s included</h3>
+        <ul>
+          <li>Free first service</li>
+          <li>Retro helmet voucher</li>
+          <li>12‑month roadside assistance</li>
+        </ul>
+      </div>
+      <div class="shop-card">
+        <h3>Availability</h3>
+        <ul>
+          <li>Limited stock</li>
+          <li>Test rides available</li>
+          <li>Trade‑in options</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="../contact/contact.html" class="cta-primary">Contact us to buy</a>
+      <button class="cta-secondary" onclick="hideYamahaXSR700Modal()">Close</button>
+    </div>
+  </div>
+</div>
+<!-- r7 -->
+<div id="yamahaR7Modal" class="bike-modal yamaha-bg">
+  <div class="bike-modal-content">
+    <button class="bike-modal-close" onclick="hideYamahaR7Modal()" aria-label="Close details">×</button>
+
+    <div class="bike-modal-header">
+      <div class="bike-modal-title">
+        <h2>Yamaha R7</h2>
+        <p class="subtitle">Middleweight supersport with sharp handling and everyday usability</p>
+      </div>
+      <div class="bike-modal-meta">
+        <span class="badge in-stock">In stock</span>
+        <span class="badge warranty">2‑year warranty</span>
+      </div>
+    </div>
+
+    <img src="../images/YamahaR7-bikes.png" alt="Yamaha R7" class="bike-modal-img">
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Key specifications</h3>
+        <ul>
+          <li>Engine: 689cc parallel twin</li>
+          <li>Power: 72 hp</li>
+          <li>Top speed: 230 km/h</li>
+          <li>Weight: 188 kg</li>
+          <li>ABS: Standard</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Technology & features</h3>
+        <ul>
+          <li>Sport‑tuned suspension</li>
+          <li>Assist & slipper clutch</li>
+          <li>LED headlights & TFT display</li>
+          <li>Lightweight frame</li>
+          <li>Track‑ready ergonomics</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shop-grid">
+      <div class="shop-card">
+        <h3>Pricing</h3>
+        <p class="price-strong">$9,199</p>
+        <p class="price-note">Financing from $149/month</p>
+      </div>
+      <div class="shop-card">
+        <h3>What’s included</h3>
+        <ul>
+          <li>Free first service</li>
+          <li>Performance gear discount</li>
+          <li>12‑month roadside assistance</li>
+        </ul>
+      </div>
+      <div class="shop-card">
+        <h3>Availability</h3>
+        <ul>
+          <li>Immediate delivery</li>
+          <li>Test rides available</li>
+          <li>Trade‑in options</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="../contact/contact.html" class="cta-primary">Contact us to buy</a>
+      <button class="cta-secondary" onclick="hideYamahaR7Modal()">Close</button>
+    </div>
+  </div>
+</div>
+<!-- Zx-10r -->
+<div id="kawasakiZx10rModal" class="bike-modal kawasaki-bg">
+  <div class="bike-modal-content">
+    <button class="bike-modal-close" onclick="hideKawasakiZx10rModal()" aria-label="Close details">×</button>
+
+    <div class="bike-modal-header">
+      <div class="bike-modal-title">
+        <h2>Kawasaki Ninja ZX‑10R</h2>
+        <p class="subtitle">Track‑ready superbike with championship DNA</p>
+      </div>
+      <div class="bike-modal-meta">
+        <span class="badge in-stock">In stock</span>
+        <span class="badge warranty">2‑year warranty</span>
+      </div>
+    </div>
+
+    <img src="../images/kawasaki-zx10r-bikes.png" alt="Kawasaki Ninja ZX-10R" class="bike-modal-img">
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Key specifications</h3>
+        <ul>
+          <li>Engine: 998cc inline‑4</li>
+          <li>Power: 203 hp</li>
+          <li>Top speed: 299 km/h</li>
+          <li>Weight: 207 kg</li>
+          <li>Electronics: IMU‑based rider aids</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Technology & features</h3>
+        <ul>
+          <li>Kawasaki Cornering Management Function</li>
+          <li>Launch control & quickshifter</li>
+          <li>Öhlins electronic steering damper</li>
+          <li>Full‑color TFT display</li>
+          <li>Integrated riding modes</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shop-grid">
+      <div class="shop-card">
+        <h3>Pricing</h3>
+        <p class="price-strong">$17,499</p>
+        <p class="price-note">Financing from $289/month</p>
+      </div>
+      <div class="shop-card">
+        <h3>What’s included</h3>
+        <ul>
+          <li>Free first service</li>
+          <li>Performance gear voucher</li>
+          <li>12‑month roadside assistance</li>
+        </ul>
+      </div>
+      <div class="shop-card">
+        <h3>Availability</h3>
+        <ul>
+          <li>Immediate delivery</li>
+          <li>Test rides available</li>
+          <li>Trade‑in options</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="../contact/contact.html" class="cta-primary">Contact us to buy</a>
+      <button class="cta-secondary" onclick="hideKawasakiZx10rModal()">Close</button>
+    </div>
+  </div>
+</div>
+<!-- z650 -->
+<div id="kawasakiZ650Modal" class="bike-modal kawasaki-bg">
+  <div class="bike-modal-content">
+    <button class="bike-modal-close" onclick="hideKawasakiZ650Modal()" aria-label="Close details">×</button>
+
+    <div class="bike-modal-header">
+      <div class="bike-modal-title">
+        <h2>Kawasaki Z650</h2>
+        <p class="subtitle">Agile naked bike with sporty performance</p>
+      </div>
+      <div class="bike-modal-meta">
+        <span class="badge in-stock">In stock</span>
+        <span class="badge warranty">2‑year warranty</span>
+      </div>
+    </div>
+
+    <img src="../images/KawasakiZ650-bikes.png" alt="Kawasaki Z650" class="bike-modal-img">
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Key specifications</h3>
+        <ul>
+          <li>Engine: 649cc parallel twin</li>
+          <li>Power: 67 hp</li>
+          <li>Weight: 188 kg</li>
+          <li>Top speed: 200 km/h</li>
+          <li>ABS: Standard</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Technology & features</h3>
+        <ul>
+          <li>Assist & slipper clutch</li>
+          <li>LED lighting</li>
+          <li>Digital TFT display</li>
+          <li>Smartphone connectivity</li>
+          <li>Lightweight trellis frame</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shop-grid">
+      <div class="shop-card">
+        <h3>Pricing</h3>
+        <p class="price-strong">$8,299</p>
+        <p class="price-note">Financing from $139/month</p>
+      </div>
+      <div class="shop-card">
+        <h3>What’s included</h3>
+        <ul>
+          <li>Free first service</li>
+          <li>Helmet voucher</li>
+          <li>12‑month roadside assistance</li>
+        </ul>
+      </div>
+      <div class="shop-card">
+        <h3>Availability</h3>
+        <ul>
+          <li>Immediate delivery</li>
+          <li>Test rides available</li>
+          <li>Trade‑in options</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="../contact/contact.html" class="cta-primary">Contact us to buy</a>
+      <button class="cta-secondary" onclick="hideKawasakiZ650Modal()">Close</button>
+    </div>
+  </div>
+</div>
+<!-- versys 600 -->
+<div id="kawasakiVersys650Modal" class="bike-modal kawasaki-bg">
+  <div class="bike-modal-content">
+    <button class="bike-modal-close" onclick="hideKawasakiVersys650Modal()" aria-label="Close details">×</button>
+
+    <div class="bike-modal-header">
+      <div class="bike-modal-title">
+        <h2>Kawasaki Versys 650</h2>
+        <p class="subtitle">Versatile touring machine for all roads</p>
+      </div>
+      <div class="bike-modal-meta">
+        <span class="badge in-stock">In stock</span>
+        <span class="badge warranty">2‑year warranty</span>
+      </div>
+    </div>
+
+    <img src="../images/KawasakiVersys650-bikes.png" alt="Kawasaki Versys 650" class="bike-modal-img">
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Key specifications</h3>
+        <ul>
+          <li>Engine: 649cc parallel twin</li>
+          <li>Power: 67 hp</li>
+          <li>Weight: 216 kg</li>
+          <li>Fuel capacity: 21L</li>
+          <li>ABS: Standard</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Technology & features</h3>
+        <ul>
+          <li>Adjustable windscreen</li>
+          <li>Long‑travel suspension</li>
+          <li>Comfort touring seat</li>
+          <li>LED lighting</li>
+          <li>Smartphone connectivity</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shop-grid">
+      <div class="shop-card">
+        <h3>Pricing</h3>
+        <p class="price-strong">$9,199</p>
+        <p class="price-note">Financing from $149/month</p>
+      </div>
+      <div class="shop-card">
+        <h3>What’s included</h3>
+        <ul>
+          <li>Free first service</li>
+          <li>Touring kit discount</li>
+          <li>12‑month roadside assistance</li>
+        </ul>
+      </div>
+      <div class="shop-card">
+        <h3>Availability</h3>
+        <ul>
+          <li>Immediate delivery</li>
+          <li>Demo rides available</li>
+          <li>Trade‑in options</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="../contact/contact.html" class="cta-primary">Contact us to buy</a>
+      <button class="cta-secondary" onclick="hideKawasakiVersys650Modal()">Close</button>
+    </div>
+  </div>
+</div>
+<!-- z400 -->
+<div id="kawasakiNinja400Modal" class="bike-modal kawasaki-bg">
+  <div class="bike-modal-content">
+    <button class="bike-modal-close" onclick="hideKawasakiNinja400Modal()" aria-label="Close details">×</button>
+
+    <div class="bike-modal-header">
+      <div class="bike-modal-title">
+        <h2>Kawasaki Ninja 400</h2>
+        <p class="subtitle">Lightweight sportbike with aggressive styling and everyday usability</p>
+      </div>
+      <div class="bike-modal-meta">
+        <span class="badge in-stock">In stock</span>
+        <span class="badge warranty">2‑year warranty</span>
+      </div>
+    </div>
+
+    <img src="../images/KawasakiNinja400-bikes.png" alt="Kawasaki Ninja 400" class="bike-modal-img">
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Key specifications</h3>
+        <ul>
+          <li>Engine: 399cc parallel twin</li>
+          <li>Power: 47 hp</li>
+          <li>Top speed: 190 km/h</li>
+          <li>Weight: 168 kg</li>
+          <li>ABS: Standard</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Technology & features</h3>
+        <ul>
+          <li>Assist & slipper clutch</li>
+          <li>LED headlights</li>
+          <li>Sport‑tuned suspension</li>
+          <li>Digital LCD display</li>
+          <li>Beginner‑friendly ergonomics</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shop-grid">
+      <div class="shop-card">
+        <h3>Pricing</h3>
+        <p class="price-strong">$5,699</p>
+        <p class="price-note">Financing from $95/month</p>
+      </div>
+      <div class="shop-card">
+        <h3>What’s included</h3>
+        <ul>
+          <li>Free first service</li>
+          <li>Starter gear discount</li>
+          <li>12‑month roadside assistance</li>
+        </ul>
+      </div>
+      <div class="shop-card">
+        <h3>Availability</h3>
+        <ul>
+          <li>Immediate delivery</li>
+          <li>Test rides available</li>
+          <li>Trade‑in options</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="../contact/contact.html" class="cta-primary">Contact us to buy</a>
+      <button class="cta-secondary" onclick="hideKawasakiNinja400Modal()">Close</button>
+    </div>
+  </div>
+</div>
+<!-- z900rs -->
+<div id="kawasakiZ900rsModal" class="bike-modal kawasaki-bg">
+  <div class="bike-modal-content">
+    <button class="bike-modal-close" onclick="hideKawasakiZ900rsModal()" aria-label="Close details">×</button>
+
+    <div class="bike-modal-header">
+      <div class="bike-modal-title">
+        <h2>Kawasaki Z900RS</h2>
+        <p class="subtitle">Retro styling meets modern muscle and performance</p>
+      </div>
+      <div class="bike-modal-meta">
+        <span class="badge in-stock">Limited stock</span>
+        <span class="badge warranty">2‑year warranty</span>
+      </div>
+    </div>
+
+    <img src="../images/KawasakiZ900RS-bikes.png" alt="Kawasaki Z900RS" class="bike-modal-img">
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Key specifications</h3>
+        <ul>
+          <li>Engine: 948cc inline‑4</li>
+          <li>Power: 111 hp</li>
+          <li>Top speed: 225 km/h</li>
+          <li>Weight: 215 kg</li>
+          <li>ABS: Standard</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Technology & features</h3>
+        <ul>
+          <li>Retro‑modern design</li>
+          <li>Assist & slipper clutch</li>
+          <li>LED lighting</li>
+          <li>Adjustable suspension</li>
+          <li>Digital/analog hybrid dash</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shop-grid">
+      <div class="shop-card">
+        <h3>Pricing</h3>
+        <p class="price-strong">$11,999</p>
+        <p class="price-note">Financing from $199/month</p>
+      </div>
+      <div class="shop-card">
+        <h3>What’s included</h3>
+        <ul>
+          <li>Free first service</li>
+          <li>Retro helmet voucher</li>
+          <li>12‑month roadside assistance</li>
+        </ul>
+      </div>
+      <div class="shop-card">
+        <h3>Availability</h3>
+        <ul>
+          <li>Limited stock</li>
+          <li>Test rides available</li>
+          <li>Trade‑in options</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="../contact/contact.html" class="cta-primary">Contact us to buy</a>
+      <button class="cta-secondary" onclick="hideKawasakiZ900rsModal()">Close</button>
+    </div>
+  </div>
+</div>
+<!-- klx300 -->
+<div id="kawasakiKlx300Modal" class="bike-modal kawasaki-bg">
+  <div class="bike-modal-content">
+    <button class="bike-modal-close" onclick="hideKawasakiKlx300Modal()" aria-label="Close details">×</button>
+
+    <div class="bike-modal-header">
+      <div class="bike-modal-title">
+        <h2>Kawasaki KLX300</h2>
+        <p class="subtitle">Dual‑sport fun for both street and trail</p>
+      </div>
+      <div class="bike-modal-meta">
+        <span class="badge in-stock">In stock</span>
+        <span class="badge warranty">1‑year warranty</span>
+      </div>
+    </div>
+
+    <img src="../images/KawasakiKLX300-bikes.png" alt="Kawasaki KLX300" class="bike-modal-img">
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Key specifications</h3>
+        <ul>
+          <li>Engine: 292cc single‑cylinder</li>
+          <li>Power: 27 hp</li>
+          <li>Weight: 137 kg</li>
+          <li>Seat height: 890 mm</li>
+          <li>Fuel capacity: 7.7L</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Technology & features</h3>
+        <ul>
+          <li>Lightweight dual‑sport design</li>
+          <li>Long‑travel suspension</li>
+          <li>Street‑legal with off‑road capability</li>
+          <li>Digital instrumentation</li>
+          <li>Durable steel frame</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shop-grid">
+      <div class="shop-card">
+        <h3>Pricing</h3>
+        <p class="price-strong">$6,199</p>
+        <p class="price-note">Financing from $99/month</p>
+      </div>
+      <div class="shop-card">
+        <h3>What’s included</h3>
+        <ul>
+          <li>Free first service</li>
+          <li>Trail gear discount</li>
+          <li>12‑month roadside assistance</li>
+        </ul>
+      </div>
+      <div class="shop-card">
+        <h3>Availability</h3>
+        <ul>
+          <li>Immediate delivery</li>
+          <li>Demo rides available</li>
+          <li>Trade‑in options</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="../contact/contact.html" class="cta-primary">Contact us to buy</a>
+      <button class="cta-secondary" onclick="hideKawasakiKlx300Modal()">Close</button>
+    </div>
+  </div>
+</div>
+<!-- ================= HONDA CBR1000RR-R Fireblade SP ================= -->
+<div id="hondaCbr1000Modal" class="bike-modal honda-bg">
+  <div class="bike-modal-content">
+    <button class="bike-modal-close" onclick="hideHondaCbr1000Modal()" aria-label="Close details">×</button>
+
+    <div class="bike-modal-header">
+      <div class="bike-modal-title">
+        <h2>Honda CBR1000RR‑R Fireblade SP</h2>
+        <p class="subtitle">Precision superbike engineered for the track</p>
+      </div>
+      <div class="bike-modal-meta">
+        <span class="badge in-stock">In stock</span>
+        <span class="badge warranty">2‑year warranty</span>
+      </div>
+    </div>
+
+    <img src="../images/honda-cbr1000rr-fireblade-bikes.png" alt="Honda CBR1000RR-R Fireblade SP" class="bike-modal-img">
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Key specifications</h3>
+        <ul>
+          <li>Engine: 999cc inline‑4</li>
+          <li>Power: 214 hp</li>
+          <li>Top speed: 299 km/h</li>
+          <li>Weight: 201 kg</li>
+          <li>Electronics: IMU‑based rider aids</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Technology & features</h3>
+        <ul>
+          <li>Winglet aerodynamics</li>
+          <li>Quickshifter & launch control</li>
+          <li>Öhlins electronic suspension</li>
+          <li>Full‑color TFT display</li>
+          <li>Selectable riding modes</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shop-grid">
+      <div class="shop-card">
+        <h3>Pricing</h3>
+        <p class="price-strong">$28,900</p>
+        <p class="price-note">Financing from $399/month</p>
+      </div>
+      <div class="shop-card">
+        <h3>What’s included</h3>
+        <ul>
+          <li>Free first service</li>
+          <li>Performance gear voucher</li>
+          <li>12‑month roadside assistance</li>
+        </ul>
+      </div>
+      <div class="shop-card">
+        <h3>Availability</h3>
+        <ul>
+          <li>Immediate delivery</li>
+          <li>Test rides available</li>
+          <li>Trade‑in options</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="../contact/contact.html" class="cta-primary">Contact us to buy</a>
+      <button class="cta-secondary" onclick="hideHondaCbr1000Modal()">Close</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- ================= HONDA CB650R ================= -->
+<div id="hondaCb650rModal" class="bike-modal honda-bg">
+  <div class="bike-modal-content">
+    <button class="bike-modal-close" onclick="hideHondaCb650rModal()" aria-label="Close details">×</button>
+
+    <div class="bike-modal-header">
+      <div class="bike-modal-title">
+        <h2>Honda CB650R</h2>
+        <p class="subtitle">Neo‑sports café styling with inline‑four power</p>
+      </div>
+      <div class="bike-modal-meta">
+        <span class="badge in-stock">In stock</span>
+        <span class="badge warranty">2‑year warranty</span>
+      </div>
+    </div>
+
+    <img src="../images/honda-cb650r-bikes.png" alt="Honda CB650R" class="bike-modal-img">
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Key specifications</h3>
+        <ul>
+          <li>Engine: 649cc inline‑4</li>
+          <li>Power: 94 hp</li>
+          <li>Top speed: 220 km/h</li>
+          <li>Weight: 202 kg</li>
+          <li>ABS: Standard</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Technology & features</h3>
+        <ul>
+          <li>Neo‑sports café design</li>
+          <li>Assist & slipper clutch</li>
+          <li>LED lighting</li>
+          <li>Digital LCD display</li>
+          <li>Upright ergonomics</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shop-grid">
+      <div class="shop-card">
+        <h3>Pricing</h3>
+        <p class="price-strong">$9,399</p>
+        <p class="price-note">Financing from $149/month</p>
+      </div>
+      <div class="shop-card">
+        <h3>What’s included</h3>
+        <ul>
+          <li>Free first service</li>
+          <li>Helmet voucher</li>
+          <li>12‑month roadside assistance</li>
+        </ul>
+      </div>
+      <div class="shop-card">
+        <h3>Availability</h3>
+        <ul>
+          <li>Immediate delivery</li>
+          <li>Test rides available</li>
+          <li>Trade‑in options</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="../contact/contact.html" class="cta-primary">Contact us to buy</a>
+      <button class="cta-secondary" onclick="hideHondaCb650rModal()">Close</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- ================= HONDA AFRICA TWIN ================= -->
+<div id="hondaAfricaTwinModal" class="bike-modal honda-bg">
+  <div class="bike-modal-content">
+    <button class="bike-modal-close" onclick="hideHondaAfricaTwinModal()" aria-label="Close details">×</button>
+
+    <div class="bike-modal-header">
+      <div class="bike-modal-title">
+        <h2>Honda Africa Twin</h2>
+        <p class="subtitle">Adventure‑ready with off‑road DNA and touring comfort</p>
+      </div>
+      <div class="bike-modal-meta">
+        <span class="badge in-stock">Pre‑order</span>
+        <span class="badge warranty">2‑year warranty</span>
+      </div>
+    </div>
+
+    <img src="../images/honda-africa-twin-bikes.png" alt="Honda Africa Twin" class="bike-modal-img">
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Key specifications</h3>
+        <ul>
+          <li>Engine: 1084cc parallel twin</li>
+          <li>Power: 101 hp</li>
+          <li>Weight: 226 kg</li>
+          <li>Fuel capacity: 24.8L</li>
+          <li>Electronics: IMU‑based rider aids</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Technology & features</h3>
+        <ul>
+          <li>Selectable riding modes</li>
+          <li>Optional DCT automatic gearbox</li>
+          <li>Long‑travel suspension</li>
+          <li>Full‑color TFT with Apple CarPlay</li>
+          <li>Adjustable windscreen</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shop-grid">
+      <div class="shop-card">
+        <h3>Pricing</h3>
+        <p class="price-strong">$14,499</p>
+        <p class="price-note">Financing from $229/month</p>
+      </div>
+      <div class="shop-card">
+        <h3>What’s included</h3>
+        <ul>
+          <li>Free pannier set</li>
+          <li>First service included</li>
+          <li>Adventure gear discount</li>
+        </ul>
+      </div>
+      <div class="shop-card">
+        <h3>Availability</h3>
+        <ul>
+          <li>Pre‑order now</li>
+          <li>Delivery in 6–8 weeks</li>
+          <li>Demo rides available</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="../contact/contact.html" class="cta-primary">Reserve now</a>
+      <button class="cta-secondary" onclick="hideHondaAfricaTwinModal()">Close</button>
+    </div>
+  </div>
+</div>
+<!-- ================= HONDA CBR500R ================= -->
+<div id="hondaCbr500rModal" class="bike-modal honda-bg">
+  <div class="bike-modal-content">
+    <button class="bike-modal-close" onclick="hideHondaRebel500Modal()" aria-label="Close details">×</button>
+
+    <div class="bike-modal-header">
+      <div class="bike-modal-title">
+        <h2>Honda CBR500R</h2>
+        <p class="subtitle">Sporty twin‑cylinder performance for everyday riders</p>
+      </div>
+      <div class="bike-modal-meta">
+        <span class="badge in-stock">In stock</span>
+        <span class="badge warranty">2‑year warranty</span>
+      </div>
+    </div>
+
+    <img src="../images/honda-cbr500r-bikes.png" alt="Honda CBR500R" class="bike-modal-img">
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Key specifications</h3>
+        <ul>
+          <li>Engine: 471cc parallel twin</li>
+          <li>Power: 47 hp</li>
+          <li>Top speed: 185 km/h</li>
+          <li>Weight: 192 kg</li>
+          <li>ABS: Standard</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Technology & features</h3>
+        <ul>
+          <li>Sporty fairing design</li>
+          <li>Assist & slipper clutch</li>
+          <li>LED headlights</li>
+          <li>Digital LCD display</li>
+          <li>Beginner‑friendly ergonomics</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shop-grid">
+      <div class="shop-card">
+        <h3>Pricing</h3>
+        <p class="price-strong">$7,299</p>
+        <p class="price-note">Financing from $119/month</p>
+      </div>
+      <div class="shop-card">
+        <h3>What’s included</h3>
+        <ul>
+          <li>Free first service</li>
+          <li>Starter gear discount</li>
+          <li>12‑month roadside assistance</li>
+        </ul>
+      </div>
+      <div class="shop-card">
+        <h3>Availability</h3>
+        <ul>
+          <li>Immediate delivery</li>
+          <li>Test rides available</li>
+          <li>Trade‑in options</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="../contact/contact.html" class="cta-primary">Contact us to buy</a>
+      <button class="cta-secondary" onclick="hideHondaRebel500Modal()">Close</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- ================= HONDA REBEL 1100 ================= -->
+<div id="hondaRebel1100Modal" class="bike-modal honda-bg">
+  <div class="bike-modal-content">
+    <button class="bike-modal-close" onclick="hideHondaGoldWingModal()" aria-label="Close details">×</button>
+
+    <div class="bike-modal-header">
+      <div class="bike-modal-title">
+        <h2>Honda Rebel 1100</h2>
+        <p class="subtitle">Modern cruiser with torque‑rich twin and DCT option</p>
+      </div>
+      <div class="bike-modal-meta">
+        <span class="badge in-stock">In stock</span>
+        <span class="badge warranty">2‑year warranty</span>
+      </div>
+    </div>
+
+    <img src="../images/honda-rebel1100-bikes.png" alt="Honda Rebel 1100" class="bike-modal-img">
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Key specifications</h3>
+        <ul>
+          <li>Engine: 1084cc parallel twin</li>
+          <li>Power: 86 hp</li>
+          <li>Top speed: 190 km/h</li>
+          <li>Weight: 223 kg</li>
+          <li>Transmission: 6‑speed or optional DCT</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Technology & features</h3>
+        <ul>
+          <li>Selectable riding modes</li>
+          <li>Throttle‑by‑wire</li>
+          <li>LED lighting</li>
+          <li>Optional DCT automatic gearbox</li>
+          <li>Comfortable cruiser ergonomics</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shop-grid">
+      <div class="shop-card">
+        <h3>Pricing</h3>
+        <p class="price-strong">$9,549</p>
+        <p class="price-note">Financing from $159/month</p>
+      </div>
+      <div class="shop-card">
+        <h3>What’s included</h3>
+        <ul>
+          <li>Free first service</li>
+          <li>Cruiser gear discount</li>
+          <li>12‑month roadside assistance</li>
+        </ul>
+      </div>
+      <div class="shop-card">
+        <h3>Availability</h3>
+        <ul>
+          <li>Immediate delivery</li>
+          <li>Demo rides available</li>
+          <li>Trade‑in options</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="../contact/contact.html" class="cta-primary">Contact us to buy</a>
+      <button class="cta-secondary" onclick="hideHondaGoldWingModal()">Close</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- ================= HONDA CRF300L ================= -->
+<div id="hondaCrf300lModal" class="bike-modal honda-bg">
+  <div class="bike-modal-content">
+    <button class="bike-modal-close" onclick="hideHondaCrf300lModal()" aria-label="Close details">×</button>
+
+    <div class="bike-modal-header">
+      <div class="bike-modal-title">
+        <h2>Honda CRF300L</h2>
+        <p class="subtitle">Lightweight dual‑sport for trail and urban terrain</p>
+      </div>
+      <div class="bike-modal-meta">
+        <span class="badge in-stock">In stock</span>
+        <span class="badge warranty">1‑year warranty</span>
+      </div>
+    </div>
+
+    <img src="../images/honda-crf300l-bikes.png" alt="Honda CRF300L" class="bike-modal-img">
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Key specifications</h3>
+        <ul>
+          <li>Engine: 286cc single‑cylinder</li>
+          <li>Power: 27 hp</li>
+          <li>Weight: 142 kg</li>
+          <li>Seat height: 880 mm</li>
+          <li>Fuel capacity: 7.8L</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Technology & features</h3>
+        <ul>
+          <li>Lightweight dual‑sport design</li>
+          <li>Long‑travel suspension</li>
+          <li>Street‑legal with off‑road capability</li>
+          <li>Digital instrumentation</li>
+          <li>Durable steel frame</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shop-grid">
+      <div class="shop-card">
+        <h3>Pricing</h3>
+        <p class="price-strong">$5,699</p>
+        <p class="price-note">Financing from $95/month</p>
+      </div>
+      <div class="shop-card">
+        <h3>What’s included</h3>
+        <ul>
+          <li>Free first service</li>
+          <li>Trail gear discount</li>
+          <li>12‑month roadside assistance</li>
+        </ul>
+      </div>
+      <div class="shop-card">
+        <h3>Availability</h3>
+        <ul>
+          <li>Immediate delivery</li>
+          <li>Demo rides available</li>
+          <li>Trade‑in options</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="../contact/contact.html" class="cta-primary">Contact us to buy</a>
+      <button class="cta-secondary" onclick="hideHondaCrf300lModal()">Close</button>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Footer -->
+    <footer class="bg-dark text-light pt-5 pb-4">
+      <div class="container">
+        <div class="row">
+          <!-- Company Info -->
+          <div class="col-md-4 mb-4">
+            <h5 class="text-uppercase fw-bold">IronSteed Motors</h5>
+            <p>
+              Driven by passion, powered by performance. IronSteed Motors delivers
+              premium motorcycles, gear, and accessories for riders who live for
+              the road.
+            </p>
+            <p><i class="bi bi-geo-alt-fill me-2"></i>123 Steelhorse Blvd, Prizren, Kosovo</p>
+            <p><i class="bi bi-envelope-fill me-2"></i>support@ironsteedmotors.com</p>
+            <p><i class="bi bi-telephone-fill me-2"></i>+383 49 123 456</p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="col-md-2 mb-4">
+            <h6 class="text-uppercase fw-bold">Quick Links</h6>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Bikes</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Accessories</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Customer Service -->
+          <div class="col-md-3 mb-4">
+            <h6 class="text-uppercase fw-bold">Customer Service</h6>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-light text-decoration-none">FAQs</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Shipping &amp; Returns</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Warranty</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Track Order</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <!-- Newsletter & Social -->
+          <div class="col-md-3 mb-4">
+            <h6 class="text-uppercase fw-bold">Stay Connected</h6>
+            <form class="mb-3">
+              <div class="input-group">
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Your email"
+                  aria-label="Email"
+                >
+                <button class="btn btn-outline-light" type="submit">Subscribe</button>
+              </div>
+            </form>
+            <div>
+              <a href="https://www.facebook.com" class="text-light me-3"><i class="bi bi-facebook"></i></a>
+              <a href="https://www.instagram.com" class="text-light me-3"><i class="bi bi-instagram"></i></a>
+              <a href="https://www.twitter.com" class="text-light me-3"><i class="bi bi-twitter"></i></a>
+              <a href="https://www.youtube.com" class="text-light"><i class="bi bi-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <hr class="border-light" />
+        <div class="text-center">
+          <p class="mb-0">&copy; 2025 IronSteed Motors. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <!-- Bootstrap JS Bundle -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+    ></script>
+    <!-- Custom JS -->
+    <script src="bikes.js"></script>
+  </body>
+  </html>

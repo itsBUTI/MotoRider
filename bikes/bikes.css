@@ -1,0 +1,552 @@
+/* ===== Yamaha Section ===== */
+.yamaha-section {
+  background: url('../images/yamaha-logo.png') center/cover no-repeat;
+  position: relative;
+  padding: 60px 20px;
+  color: white;
+}
+
+.yamaha-section .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 10px;
+}
+
+/* ===== Header ===== */
+.yamaha-header {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ===== Grid Layout ===== */
+.bike-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Always 3 per row on desktop */
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .bike-cards {
+    grid-template-columns: repeat(2, 1fr); /* 2 per row on tablets */
+  }
+}
+
+@media (max-width: 600px) {
+  .bike-cards {
+    grid-template-columns: 1fr; /* 1 per row on mobile */
+  }
+}
+
+/* ===== Card Styling ===== */
+.bike-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.bike-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* ===== Image Styling ===== */
+.bike-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+/* Gradient overlay for image pop */
+.bike-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.4), rgba(0,0,0,0));
+  pointer-events: none;
+}
+
+/* ===== Text & Price ===== */
+.bike-card h3 {
+  margin: 15px 0 10px;
+  font-size: 1.4rem;
+}
+
+.bike-card p {
+  font-size: 0.95rem;
+  color: #ddd;
+  flex-grow: 1;
+}
+
+.price {
+  display: block;
+  margin: 10px 0;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #ffcc00;
+}
+
+/* ===== Button Styling ===== */
+button {
+  background: #ff0000;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #cc0000;
+}
+/* ===== Kawasaki Section ===== */
+.kawasaki-section {
+  background: url('../images/kawasaki-logo.png') center/cover no-repeat;
+  position: relative;
+  padding: 60px 20px;
+  color: white;
+}
+
+.kawasaki-section .kawasaki-overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.kawasaki-header {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ===== Grid Layout ===== */
+.kawasaki-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .kawasaki-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .kawasaki-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Card Styling ===== */
+.kawasaki-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.kawasaki-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.kawasaki-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.kawasaki-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.4), rgba(0,0,0,0));
+  pointer-events: none;
+}
+
+.kawasaki-card h3 {
+  margin: 15px 0 10px;
+  font-size: 1.4rem;
+}
+
+.kawasaki-card p {
+  font-size: 0.95rem;
+  color: #ddd;
+  flex-grow: 1;
+}
+
+.kawasaki-price {
+  display: block;
+  margin: 10px 0;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #00ff00; /* Kawasaki green */
+}
+
+.kawasaki-button {
+  background: #00aa00;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.kawasaki-button:hover {
+  background: #008800;
+}
+/* ===== Honda Section ===== */
+.honda-section {
+  background: url('../images/honda-logo.png') center/cover no-repeat;
+  position: relative;
+  padding: 60px 20px;
+  color: white;
+}
+
+.honda-section .honda-overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.honda-header {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ===== Grid Layout ===== */
+.honda-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .honda-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .honda-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Card Styling ===== */
+.honda-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.honda-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.honda-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.honda-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.4), rgba(0,0,0,0));
+  pointer-events: none;
+}
+
+.honda-card h3 {
+  margin: 15px 0 10px;
+  font-size: 1.4rem;
+}
+
+.honda-card p {
+  font-size: 0.95rem;
+  color: #ddd;
+  flex-grow: 1;
+}
+
+.honda-price {
+  display: block;
+  margin: 10px 0;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #ff0000; /* Honda red */
+}
+
+.honda-button {
+  background: #cc0000;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.honda-button:hover {
+  background: #aa0000;
+}
+/* Overlay adopts brand background */
+.bike-modal {
+  position: fixed;
+  inset: 0;
+  display: none; /* toggled to flex via JS */
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  background-position: center;
+  background-size: cover;
+  /* subtle overlay over brand image */
+  background-blend-mode: multiply;
+}
+
+/* Brand backgrounds */
+.yamaha-bg { background-image: url('../images/yamaha-logo.png'); background-color: rgba(0,0,0,0.6); }
+.kawasaki-bg { background-image: url('../images/kawasaki-logo.png'); background-color: rgba(0,0,0,0.6); }
+.honda-bg { background-image: url('../images/honda-logo.png'); background-color: rgba(0,0,0,0.6); }
+
+/* Content: glass card with depth */
+.bike-modal-content {
+  width: min(1000px, 92vw);
+  max-height: 84vh;
+  overflow: auto;
+  padding: 24px;
+  border-radius: 14px;
+  position: relative;
+  color: #eaeaea;
+  background: linear-gradient(180deg, rgba(20,20,20,0.85), rgba(14,14,14,0.9));
+  box-shadow: 0 24px 60px rgba(0,0,0,0.55), 0 2px 12px rgba(0,0,0,0.35);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  animation: modalSlideIn 300ms ease both;
+}
+
+/* Close button: refined */
+.bike-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.bike-modal-close:hover { background: rgba(255,255,255,0.16); transform: scale(1.04); }
+
+/* Header block */
+.bike-modal-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-end;
+  margin-bottom: 14px;
+}
+.bike-modal-title h2 {
+  margin: 0;
+  font-size: clamp(1.5rem, 2.2vw, 2rem);
+  letter-spacing: 0.4px;
+}
+.bike-modal-title .subtitle {
+  margin: 4px 0 0;
+  color: #bcbcbc;
+  font-size: 0.95rem;
+}
+.bike-modal-meta {
+  margin-left: auto;
+  display: flex;
+  gap: 8px;
+}
+.badge {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 1px solid rgba(255,255,255,0.18);
+  background: rgba(255,255,255,0.06);
+}
+.badge.in-stock { color: #7ef58f; border-color: rgba(126,245,143,0.25); }
+.badge.warranty { color: #59c2ff; border-color: rgba(89,194,255,0.25); }
+
+/* Image */
+.bike-modal-img {
+  width: 100%;
+  height: auto;
+  max-height: 38vh;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 10px 0 18px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.35);
+}
+
+/* Info grids */
+.info-grid, .shop-grid {
+  display: grid;
+  gap: 16px;
+}
+.info-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+.shop-grid { grid-template-columns: repeat(3, minmax(0,1fr)); }
+
+@media (max-width: 900px) {
+  .info-grid { grid-template-columns: 1fr; }
+  .shop-grid { grid-template-columns: 1fr; }
+}
+
+.info-card, .shop-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 16px;
+}
+.info-card h3, .shop-card h3 {
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+  color: #ffffff;
+}
+.info-card ul, .shop-card ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.info-card ul li, .shop-card ul li {
+  padding: 6px 0;
+  color: #d6d6d6;
+  border-bottom: 1px dashed rgba(255,255,255,0.12);
+}
+.info-card ul li:last-child, .shop-card ul li:last-child { border-bottom: none; }
+
+/* Price highlight */
+.price-strong {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #7ef58f;
+}
+.price-note {
+  margin-top: 4px;
+  color: #bcbcbc;
+}
+
+/* CTA row */
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+.cta-primary, .cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+/* Simple, stylish primary CTA */
+.cta-primary {
+  background: #e02727;          /* rich red */
+  color: #fff;
+  border: 1px solid #b81f1f;     /* subtle edge definition */
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  /* removed glow and transform */
+  box-shadow: none;
+}
+
+.cta-primary:hover,
+.cta-primary:focus {
+  background: #c92222;           /* slightly darker on hover */
+  border-color: #a11b1b;
+  color: #ffffff;
+}
+
+/* Keep secondary consistent (optional tweak to match the simpler aesthetic) */
+.cta-secondary {
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  box-shadow: none;              /* no glow */
+}
+
+.cta-secondary:hover,
+.cta-secondary:focus {
+  background: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.22);
+}
+
+/* Nice scroll for content */
+.bike-modal-content::-webkit-scrollbar { width: 10px; }
+.bike-modal-content::-webkit-scrollbar-track { background: rgba(255,255,255,0.04); border-radius: 10px; }
+.bike-modal-content::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.18); border-radius: 10px; }
+.bike-modal-content::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.26); }
+
+/* Animation */
+@keyframes modalSlideIn {
+  from { transform: translateY(12px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Prevent background scroll */
+body.modal-open { overflow: hidden; }

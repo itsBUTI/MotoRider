@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Bootstrap 5 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    rel="stylesheet"
+  />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="conact.css" />
+
+<!-- fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+      <!-- Sticky Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="../home/home.html">
+        <img
+          src="../images/logo.png"
+          alt="MotoRider Logo"
+          height="40"
+          class="d-inline-block align-text-top"
+        >
+      </a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="../home/home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="../bikes/bikes.html">Bikes</a></li>
+          <li class="nav-item"><a class="nav-link" href="../accessories/accessories.html">Accessories</a></li>
+          <li class="nav-item"><a class="nav-link" href="../about/about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="../contact/contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+   <!-- Hero -->
+  <section class="contact-hero">
+    <div class="overlay">
+      <div class="container text-center">
+        <h1>Get in Touch</h1>
+        <p>We’d love to hear from you — whether it’s about bikes, events, or just sharing your story.</p>
+      </div>
+    </div>
+  </section>
+
+ <!-- Contact Info -->
+<section class="contact-info container">
+  <h2 class="section-title">Contact Channels</h2>
+  <p class="section-intro">
+    Reach out to us through the channel that best fits your needs. We’re here to help with bikes, gear, events, and more.
+  </p>
+
+  <div class="card-grid">
+    <!-- General -->
+    <div class="contact-card">
+      <h3>General Inquiries</h3>
+      <ul>
+        <li>📧 <strong>Email:</strong> <a href="mailto:info@motorider.com">info@motorider.com</a></li>
+        <li>📞 <strong>Phone:</strong> <a href="tel:+383 49 123 456">+383 49 123 456</a></li>
+        <li>⏰ <strong>Hours:</strong> Mon–Sat, 10:00–18:00 (CET)</li>
+        <li>📍 <strong>Address:</strong> 123 Steelhorse Blvd, Prizren, Kosovo</li>
+      </ul>
+      <p class="note">We respond within 24–48 hours. Walk‑ins welcome during business hours.</p>
+    </div>
+
+    <!-- Sales -->
+    <div class="contact-card">
+      <h3>Sales & Accessories</h3>
+      <ul>
+        <li>🛒 <strong>Email:</strong> <a href="mailto:sales@motorider.com">sales@motorider.com</a></li>
+        <li>💬 <strong>Live Chat:</strong> Available on shop pages</li>
+        <li>📦 <strong>Support:</strong> <a href="../accessories/accessories.html">Help & Returns</a></li>
+        <li>🚚 <strong>Delivery:</strong> Free shipping in Kosovo, EU shipping available</li>
+      </ul>
+      <p class="note">For fitment questions, include your bike model/year.</p>
+    </div>
+
+    <!-- Community -->
+    <div class="contact-card">
+      <h3>Community & Events</h3>
+      <ul>
+        <li>🎉 <strong>Email:</strong> <a href="mailto:events@motorider.com">events@motorider.com</a></li>
+        <li>🎸 <strong>MotoFest:</strong> <a href="../events/motofest.html">Festival Info</a></li>
+        <li>🏍️ <strong>Club:</strong> <a href="../community/community.html">Join MotoRider Club</a></li>
+        <li>📷 <strong>Media:</strong> Press kits & accreditation available</li>
+      </ul>
+      <p class="note">We welcome collaborations with local businesses and cultural groups.</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Contact Form -->
+  <section class="contact-form container">
+    <h2>Send us a Message</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <input type="text" placeholder="Subject" required />
+      <textarea rows="6" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Map -->
+  <section class="contact-map container">
+    <h2>Visit Us</h2>
+    <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d47273.23890842182!2d20.693397923392702!3d42.223475290116916!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1353950a12f4301f%3A0xda0e2e9b8d3d5850!2sPrizren%2020000!5e0!3m2!1sen!2s!4v1759168426155!5m2!1sen!2s" 
+    width="1100" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+  </section>
+    
+<!-- Footer -->
+  <footer class="bg-dark text-light pt-5 pb-4">
+    <div class="container">
+      <div class="row">
+        <!-- Company Info -->
+        <div class="col-md-4 mb-4">
+          <h5 class="text-uppercase fw-bold">IronSteed Motors</h5>
+          <p>
+            Driven by passion, powered by performance. IronSteed Motors delivers
+            premium motorcycles, gear, and accessories for riders who live for
+            the road.
+          </p>
+          <p><i class="bi bi-geo-alt-fill me-2"></i>123 Steelhorse Blvd, Prizren, Kosovo</p>
+          <p><i class="bi bi-envelope-fill me-2"></i>support@ironsteedmotors.com</p>
+          <p><i class="bi bi-telephone-fill me-2"></i>+383 49 123 456</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-2 mb-4">
+          <h6 class="text-uppercase fw-bold">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Bikes</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Accessories</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Service -->
+        <div class="col-md-3 mb-4">
+          <h6 class="text-uppercase fw-bold">Customer Service</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-light text-decoration-none">FAQs</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Shipping &amp; Returns</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Warranty</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Track Order</a></li>
+            <li><a href="#" class="text-light text-decoration-none">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter & Social -->
+        <div class="col-md-3 mb-4">
+          <h6 class="text-uppercase fw-bold">Stay Connected</h6>
+          <form class="mb-3">
+            <div class="input-group">
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Your email"
+                aria-label="Email"
+              >
+              <button class="btn btn-outline-light" type="submit">Subscribe</button>
+            </div>
+          </form>
+          <div>
+            <a href="https://www.facebook.com" class="text-light me-3"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com" class="text-light me-3"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.twitter.com" class="text-light me-3"><i class="bi bi-twitter"></i></a>
+            <a href="https://www.youtube.com" class="text-light"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-light" />
+      <div class="text-center">
+        <p class="mb-0">&copy; 2025 IronSteed Motors. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+  ></script>
+  <!-- Custom JS -->
+  <script src="conact.css"></script>
+</body>
+</html>
